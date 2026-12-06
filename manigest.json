@@ -1,16 +1,15 @@
 {
-    "name": "Roman Gomes - Projets",
-    "short_name": "Projets",
-    "start_url": "./",
-    "display": "standalone",
-    "background_color": "#101025",
-    "theme_color": "#101025",
-    "icons": [
-        {
-            "src": "/Favicon_Projets.png",
-            "sizes": "512x512",
-            "type": "image/png",
-            "purpose": "any"
-        }
-    ]
+  "name": "Roman Gomes - Projets",
+  "short_name": "Projets",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "./Favicon_Projets.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
