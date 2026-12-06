@@ -1,0 +1,14 @@
+{
+    "name": "Roman Gomes - Projets",
+    "short_name": "Mes Projets",
+    "start_url": "/",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "/Favicon_Projets.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}
