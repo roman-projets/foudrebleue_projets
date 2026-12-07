@@ -76,7 +76,7 @@ function defiler_droite() {
         icône.src = "generateur_de_mots_de_passe.webp"
         lien.href = "https://roman-projets.github.io/foudrebleue_generateur_de_mot_de_passe/"
         descipt.innerHTML = "<h1>Générateur de mots de passe </h1> <br> <br>J’ai développé en Python générateur de mots de passe à partir d’un tutoriel vidéo de la chaîne YouTube Comment Coder. J’ai ensuite fait évoluer mon programme en une application web accessible depuis un navigateur grâce à GitHub Pages. <br> <br> La logique originale de génération aléatoire a été conservée et adaptée en JavaScript. La rematérialisation du projet en application web, notamment la création de l’interface HTML, du style CSS et l’adaptation du code JavaScript, a été réalisée avec l’aide de l’intelligence artificielle."
-        etat === 10
+        etat = 10
     }
     else {
         icône.src = "Listes de mes mangas.avif"
@@ -95,7 +95,7 @@ function defiler_gauche() {
         icône.src = "generateur_de_mots_de_passe.webp"
         lien.href = "https://roman-projets.github.io/foudrebleue_generateur_de_mot_de_passe/"
         descipt.innerHTML = "<h1>Générateur de mots de passe </h1> <br> <br>J’ai développé en Python générateur de mots de passe à partir d’un tutoriel vidéo de la chaîne YouTube Comment Coder. J’ai ensuite fait évoluer mon programme en une application web accessible depuis un navigateur grâce à GitHub Pages. <br> <br> La logique originale de génération aléatoire a été conservée et adaptée en JavaScript. La rematérialisation du projet en application web, notamment la création de l’interface HTML, du style CSS et l’adaptation du code JavaScript, a été réalisée avec l’aide de l’intelligence artificielle."
-        etat === 10
+        etat = 10
     }
     else if (etat === 10) {
         icône.src = "Chef gang.jpeg"
