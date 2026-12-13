@@ -20,7 +20,7 @@ function defiler_droite() {
     const descipt = document.querySelector("#texte");
     if (etat === 0) {
         icône.src = "Symbole Alestia.jpg"
-        lien.href = "https://foudrebleue-royaume-alestia.netlify.app"
+        lien.href = "https://roman-projets.github.io/foudrebleue_royaume_alestia/"
         descipt.innerHTML = "<h1>Royaume d'Alestia</h1> <br>Ce projet est le fruit d’un long travail 😮‍💨, que je continue encore aujourd’hui à affiner pleinement. <br> <br> Tout est parti d’une idée simple: générer un personnage dans un style Cyberpunk. Le résultat m’a immédiatement marqué (un design stylé, une ambiance forte, un fond et des vêtements qui semblaient déjà raconter quelque chose 😊). <br> <br> Sans grande conviction au départ, j’ai commencé à lui donner une identité. Une version civile. Un passé. Puis, petit à petit, tout a dérapé dans le bon sens: l’imagination a pris le dessus. <br> <br> Une organisation criminelle est apparue. Des conflits ont commencé à se dessiner. Des enjeux plus grands, plus sombres, plus complexes aussi. Et sans m’en rendre compte, une branche entière d’un projet bien plus vaste (celui dont je suis le plus fier 😉) a commencé à prendre vie sous le nom d’un royaume: ''Alestia''. <br> <br> À partir de là, tout s’est construit presque naturellement: une histoire globale, un monde détaillé, des cartes, des lieux, des protagonistes, ainsi que des mystères qui pèsent sur Alestia et son équilibre fragile. <br> <br> Aujourd’hui encore, je continue à façonner cet univers, qui ne cesse d’évoluer.Un monde plein de potentiel, mêlant Cyber Punk et Monde Médiéval.  <br> <br> Identifiant : Valantin.Latin <br> Mot de Passe : 18/04/1999";
         etat = 1;
     }
@@ -147,7 +147,7 @@ function defiler_gauche() {
     }
     else if (etat === 2) {
         icône.src = "Symbole Alestia.jpg"
-        lien.href = "https://foudrebleue-royaume-alestia.netlify.app"
+        lien.href = "https://roman-projets.github.io/foudrebleue_royaume_alestia/"
         descipt.innerHTML = "<h1>Royaume d'Alestia</h1> <br>Ce projet est le fruit d’un long travail 😮‍💨, que je continue encore aujourd’hui à affiner pleinement. <br> <br> Tout est parti d’une idée simple: générer un personnage dans un style Cyberpunk. Le résultat m’a immédiatement marqué (un design stylé, une ambiance forte, un fond et des vêtements qui semblaient déjà raconter quelque chose 😊). <br> <br> Sans grande conviction au départ, j’ai commencé à lui donner une identité. Une version civile. Un passé. Puis, petit à petit, tout a dérapé dans le bon sens: l’imagination a pris le dessus. <br> <br> Une organisation criminelle est apparue. Des conflits ont commencé à se dessiner. Des enjeux plus grands, plus sombres, plus complexes aussi. Et sans m’en rendre compte, une branche entière d’un projet bien plus vaste (celui dont je suis le plus fier 😉) a commencé à prendre vie sous le nom d’un royaume: ''Alestia''. <br> <br> À partir de là, tout s’est construit presque naturellement: une histoire globale, un monde détaillé, des cartes, des lieux, des protagonistes, ainsi que des mystères qui pèsent sur Alestia et son équilibre fragile. <br> <br> Aujourd’hui encore, je continue à façonner cet univers, qui ne cesse d’évoluer.Un monde plein de potentiel, mêlant Cyber Punk et Monde Médiéval.  <br> <br> Identifiant : Valantin.Latin <br> Mot de Passe : 18/04/1999";
         etat = 1;
     }
